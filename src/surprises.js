@@ -1,802 +1,615 @@
 const surprises = [
   {
-    day: 1,
-    emoji: "😊",
-    title: "A Small Beginning",
+    title: "Day 1 — A Little Beginning",
     message:
-      "My Beb, just wanted to start this little countdown by saying that I'm really happy our paths crossed. ❤️",
+      "My beb, this is just the beginning of something really beautiful. We may not have started with a love story, but I hope we slowly create one that becomes completely ours. ❤️",
   },
 
   {
-    day: 2,
-    emoji: "🌸",
-    title: "Just Because",
+    title: "Day 2 — A Little Smile",
     message:
-      "No special reason for this message. I just felt like telling you that you're already becoming a very nice part of my days.",
+      "Shreemahal, if this message made you smile even for a second, then today's little surprise has already done its job. 😊❤️",
   },
 
   {
-    day: 3,
-    emoji: "😌",
-    title: "One Little Confession",
+    title: "Day 3 — Just Because",
     message:
-      "I was going to write something sensible today... but then I thought of you and completely forgot what I was going to say. 😄❤️",
+      "Sivagama Sundari, no special reason today. I just wanted you to know that somewhere in my day, there is already a little thought reserved just for you. 💗",
   },
 
   {
-    day: 4,
-    emoji: "😂",
-    title: "Important Announcement",
+    title: "Day 4 — My Beb",
     message:
-      "You have officially been assigned one person who may occasionally annoy you. Unfortunately, there is no return policy. 😂❤️",
+      "My beb, slowly you're becoming one of those people whose presence makes an ordinary day feel a little more special. ❤️",
   },
 
   {
-    day: 5,
-    emoji: "💗",
-    title: "My Beb",
+    title: "Day 5 — A Tiny Secret",
     message:
-      "Beb, just in case nobody told you today — you're doing just fine. Now go enjoy your day. 😊❤"  },
+      "Here's a tiny secret, Shreemahal: I already find myself looking forward to the little moments we haven't even had yet. 💕",
+  },
+
+  {
+    title: "Day 6 — Smile Please",
+    message:
+      "Today's instruction is very simple: smile. Yes, right now. Consider this your tiny reminder from me. 😄❤️",
+  },
 
   {
-    day: 6,
-    emoji: "✨",
-    title: "A Tiny Thought",
+    title: "Day 7 — One Week",
     message:
-      "Some people slowly become familiar. Some become special. Somehow, you're becoming both.",
+      "One week of little surprises already. And somehow, sending these to you is becoming one of my favourite little things. 💗",
   },
 
   {
-    day: 7,
-    emoji: "😏",
-    title: "Okay, Beb...",
+    title: "Day 8 — A Soft Thought",
     message:
-      "I have a small problem. You're getting dangerously easy to like. 😌❤️",
+      "My beb, some people enter our lives quietly and somehow start making ordinary days feel different. I think you might be becoming that person for me. ❤️",
   },
 
   {
-    day: 8,
-    emoji: "🌷",
-    title: "For Your Smile",
+    title: "Day 9 — Little Mischief",
     message:
-      "I hope something unexpectedly nice happens to you today. And if nothing does, consider this your little something. ❤️",
+      "I was going to write something very sensible today... but then I remembered this is for you. So here's the important part: you're cute. 😌❤️",
   },
 
   {
-    day: 9,
-    emoji: "🥰",
-    title: "Honestly",
+    title: "Day 10 — Ten Days",
     message:
-      "I may not have known you for a very long time, but I'm genuinely looking forward to knowing you much, much better.",
+      "Ten little days closer. Ten little reasons to smile. And one very special person reading this. Hi, my beb. ❤️",
   },
 
   {
-    day: 10,
-    emoji: "😂",
-    title: "A Warning",
+    title: "Day 11 — You",
     message:
-      "Side effects of talking to me may include random mokka jokes, unnecessary messages and occasional flirting. Please proceed at your own risk. 😌",
+      "Shreemahal, among all the things happening in a day, sometimes one person quietly becomes the nicest thought in it. Today, that's you. 💕",
   },
 
   {
-    day: 11,
-    emoji: "❤️",
-    title: "Simple",
+    title: "Day 12 — A Little Flirty",
     message:
-      "Shreemahal, I just wanted you to know that I'm happy you're the person I'm getting to know through all of this.",
+      "My beb, I have a feeling you're going to become dangerously good at making me smile without even trying. 😏❤️",
   },
 
   {
-    day: 12,
-    emoji: "☀️",
-    title: "Good Day",
+    title: "Day 13 — Sweet Little Thing",
     message:
-      "Whatever today brings, I hope you find at least one reason to smile. If you need one, you can use this message. 😊",
+      "Sivagama Sundari, this little message has only one purpose: to remind you that you are already becoming someone very special to me. ❤️",
   },
 
   {
-    day: 13,
-    emoji: "💫",
-    title: "A Little More",
+    title: "Day 14 — Two Weeks",
     message:
-      "If you're reading this with a smile, don't blame me. You were already smiling before you opened it... probably. 😏❤️",
+      "Two weeks of tiny surprises, and I still haven't run out of reasons to smile when I think about you. That's a pretty good sign. 😊💕",
   },
 
   {
-    day: 14,
-    emoji: "😉",
-    title: "Beb Alert",
+    title: "Day 15 — A Thought",
     message:
-      "Just checking whether the cutest person reading this is having a good day. If yes, continue. If no, smile first. 😌❤️",
+      "My beb, sometimes the nicest things aren't the grand ones. Sometimes it's simply knowing that someone is thinking about you. So... I'm thinking about you. ❤️",
   },
 
   {
-    day: 15,
-    emoji: "🌷",
-    title: "Fifteen Days",
+    title: "Day 16 — Cute Warning",
     message:
-      "Day 15 already! I think we're officially past the 'just a random little website' stage now. 😄❤️",
+      "Warning: spending more time talking to you may cause random smiling, unnecessary checking of the phone, and an increasing fondness for you. 😄❤️",
   },
 
   {
-    day: 16,
-    emoji: "🥹",
-    title: "A Thought",
+    title: "Day 17 — Little Happiness",
     message:
-      "It's funny how someone can go from being a stranger to someone whose messages you actually look forward to.",
+      "Shreemahal, I hope your day has been kind to you. And if it hasn't, let this little message add at least one happy moment to it. 💗",
   },
 
   {
-    day: 17,
-    emoji: "😂",
-    title: "Officially",
+    title: "Day 18 — Slowly",
     message:
-      "I hereby declare that you are allowed to laugh at my bad jokes. But laughing at me too much may have consequences. 😂",
+      "Some beautiful things don't need to happen all at once. They can grow slowly, naturally, and beautifully. Maybe that's what makes them special. ❤️",
   },
 
   {
-    day: 18,
-    emoji: "❤️",
-    title: "No Big Speech",
+    title: "Day 19 — Nineteen",
     message:
-      "No big romantic speech today. Just this: I'm really glad I met you, Beb.",
+      "Nineteen days in, and I think this little countdown has already become more than just numbers. It's a collection of tiny thoughts meant for you. 💕",
   },
 
   {
-    day: 19,
-    emoji: "✨",
-    title: "Nineteen",
+    title: "Day 20 — My Favourite Notification",
     message:
-      "A small message for a special day in the countdown. Nothing dramatic. Just a little reminder that you're on my mind. ❤️",
+      "My beb, I have a feeling your name is going to become one of those notifications that makes me smile before I even open the message. ❤️",
   },
 
   {
-    day: 20,
-    emoji: "😊",
-    title: "Smile Please",
+    title: "Day 21 — Three Weeks",
     message:
-      "Hey Beb, yes you. Stop whatever you're doing for two seconds and smile. That's it. Carry on. ❤️",
+      "Three weeks already. Time really does move quickly when there's something nice waiting at the end of the countdown. 💗",
   },
 
   {
-    day: 21,
-    emoji: "💗",
-    title: "Getting Used To You",
+    title: "Day 22 — A Little Compliment",
     message:
-      "I'm slowly getting used to having you in my thoughts. Honestly, I don't think I want to get unused to it.",
+      "Shreemahal, you have this quiet way of making things feel a little warmer. Maybe you don't notice it, but I do. ❤️",
   },
 
   {
-    day: 22,
-    emoji: "🌸",
-    title: "A Soft Reminder",
+    title: "Day 23 — Tiny Confession",
     message:
-      "Beb, please remember three things today: eat properly, don't stress too much, and save at least one smile for me. 😌❤️",
+      "Tiny confession, my beb: I think I'm getting a little too comfortable with the idea of having you in my life. And honestly, I don't mind that at all. 😌❤️",
   },
 
   {
-    day: 23,
-    emoji: "😏",
-    title: "Between Us",
+    title: "Day 24 — Smile Tax",
     message:
-      "I was going to write something very sensible today. Then I remembered you're cute. So... never mind. 😌❤️",
+      "Today's smile tax is due immediately. No excuses. One smile from you, please. Consider it payment for today's surprise. 😄💕",
   },
 
   {
-    day: 24,
-    emoji: "☕",
-    title: "Today's Thought",
+    title: "Day 25 — Quarter Way",
     message:
-      "If today were a cup of tea, I hope it would be warm, peaceful and just a little sweet. Kind of like this message.",
+      "Twenty-five days. We're slowly collecting little moments before the big one. And I think the collection is already looking pretty beautiful. ❤️",
   },
 
   {
-    day: 25,
-    emoji: "🥰",
-    title: "Twenty Five",
+    title: "Day 26 — Just You",
     message:
-      "Twenty-five surprises in, and I still have things I want to tell you. I guess that's a good problem to have.",
+      "Sivagama Sundari, among all the little things I could write today, I'll keep it simple: I'm happy that our paths crossed. ❤️",
   },
 
   {
-    day: 26,
-    emoji: "😂",
-    title: "A Very Serious Matter",
+    title: "Day 27 — A Little Magic",
     message:
-      "I have a theory that you secretly enjoy seeing my name pop up on your phone. I'm choosing to believe this theory. 😂❤️",
+      "Some people call it coincidence. Some call it timing. Whatever it is, I'm glad it brought you into my story. ✨❤️",
   },
 
   {
-    day: 27,
-    emoji: "💫",
-    title: "A Little Magic",
+    title: "Day 28 — Four Weeks",
     message:
-      "Maybe life doesn't always need big moments. Sometimes a nice conversation with the right person is enough.",
+      "Four weeks of these tiny messages. And somewhere along the way, sending one to you started feeling like a tiny part of my day that I genuinely look forward to. 💗",
   },
 
   {
-    day: 28,
-    emoji: "❤️",
-    title: "Beb",
+    title: "Day 29 — My Beb Again",
     message:
-      "My Beb, I hope you always feel comfortable being yourself around me. That's something I really value.",
+      "My beb, I hope today gives you plenty of reasons to smile. And if you need one more, well... here I am. ❤️",
   },
 
   {
-    day: 29,
-    emoji: "🌷",
-    title: "Almost Thirty",
+    title: "Day 30 — Thirty",
     message:
-      "Just another little reminder that there's someone quietly rooting for you today. ❤️",
+      "Thirty days! That's a whole month of tiny surprises. And we're still just getting started. 😊❤️",
   },
 
   {
-    day: 30,
-    emoji: "🎉",
-    title: "Thirty!",
+    title: "Day 31 — A Little Warmth",
     message:
-      "Thirty surprises already! At this rate, I'm going to run out of excuses to message you. Just kidding. I won't. 😂❤️",
+      "Shreemahal, may your day be peaceful, your smile be big, and your heart feel a little lighter after reading this. 💕",
   },
 
   {
-    day: 31,
-    emoji: "😊",
-    title: "A Good Thing",
+    title: "Day 32 — No Big Reason",
     message:
-      "Meeting someone new can be uncertain. Getting comfortable with them feels different. I'm really enjoying that part with you.",
+      "No big speech today. No complicated words. Just one simple thought: I'm glad you're here. ❤️",
   },
 
   {
-    day: 32,
-    emoji: "💗",
-    title: "Just Saying",
+    title: "Day 33 — Getting Closer",
     message:
-      "You're becoming someone I genuinely care about. I thought you deserved to know that.",
+      "Every morning, the date gets a little closer. And somehow that makes the countdown feel more exciting every day. 💗",
   },
 
   {
-    day: 33,
-    emoji: "😌",
-    title: "Quiet Happiness",
+    title: "Day 34 — A Little Flirt",
     message:
-      "Sometimes happiness is surprisingly simple. A good conversation. A good laugh. A message from you.",
+      "My beb, I think you might be slowly becoming my favourite distraction. And honestly, I'm not planning to complain about it. 😏❤️",
   },
 
   {
-    day: 34,
-    emoji: "😉",
-    title: "Hello, Pretty",
+    title: "Day 35 — Little Things",
     message:
-      "This is your completely unofficial reminder that someone thinks you're pretty amazing. Carry on. ❤️",
+      "It's funny how little things can become important. A message, a smile, a name on the screen... and suddenly the day feels different. 💕",
   },
 
   {
-    day: 35,
-    emoji: "🌸",
-    title: "Thirty Five",
+    title: "Day 36 — Thinking Of You",
     message:
-      "I hope today treats you kindly. And if it doesn't, I'm officially blaming the day. You did nothing wrong. 😌",
+      "Just leaving a small thought here for you: someone is thinking about you and hoping you're having a lovely day. ❤️",
   },
 
   {
-    day: 36,
-    emoji: "😂",
-    title: "One Request",
+    title: "Day 37 — Smile Again",
     message:
-      "Please continue being cute. It's making this whole countdown unnecessarily difficult for me. 😂❤️",
+      "Yes, another reminder to smile. I'm becoming suspicious that making you smile might become one of my favourite hobbies. 😊❤️",
   },
 
   {
-    day: 37,
-    emoji: "✨",
-    title: "A Little Spark",
+    title: "Day 38 — Slowly Becoming",
     message:
-      "There's something really nice about slowly discovering someone's personality, little by little. I'm enjoying discovering yours.",
+      "My beb, some connections don't need to be rushed. They just need time, kindness, laughter, and two people willing to know each other. 💗",
   },
 
   {
-    day: 38,
-    emoji: "❤️",
-    title: "My Favourite Part",
+    title: "Day 39 — Almost Forty",
     message:
-      "One of my favourite things lately is simply seeing your name pop up on my phone. reminder: you already know about me, don't expect calls/messages all the time in a day from my phone :p just kidding!",
+      "We're almost at forty days. The countdown is moving, but the little memories we're creating are what really matter. ❤️",
   },
 
   {
-    day: 39,
-    emoji: "🥰",
-    title: "Almost Forty",
+    title: "Day 40 — Forty",
     message:
-      "Beb, if this message made you smile even a little, then mission accomplished. ❤️",
+      "Forty days closer to our special day. And I'm quietly excited about all the ordinary days that will come after it too. 💕",
   },
 
   {
-    day: 40,
-    emoji: "🎀",
-    title: "Forty",
+    title: "Day 41 — A Little Thought",
     message:
-      "Forty surprises. And yes, I still think this was a good idea. Especially if you're smiling right now.",
+      "Shreemahal, here's your tiny thought for today: you deserve a day filled with peace, laughter, good food, and at least one reason to smile. ❤️",
   },
 
   {
-    day: 41,
-    emoji: "😏",
-    title: "A Tiny Flirt",
+    title: "Day 42 — Six Weeks",
     message:
-      "I'm beginning to think you have a talent for making ordinary conversations feel a little more interesting. 😌",
+      "Six weeks already. Time is moving quickly, but I'm enjoying these little pauses where I get to leave something just for you. 💗",
   },
 
   {
-    day: 42,
-    emoji: "🌷",
-    title: "For You",
+    title: "Day 43 — Cute Problem",
     message:
-      "Nothing to solve. Nothing to think about. Just a tiny message saying: I hope you're doing well today. ❤️",
+      "I think I have a small problem. Every time I write something for you, I end up smiling at my own screen. This is apparently your fault. 😄❤️",
   },
 
   {
-    day: 43,
-    emoji: "💫",
-    title: "A Nice Thought",
+    title: "Day 44 — A Little More",
     message:
-      "It's nice when getting to know someone doesn't feel like an effort. With you, it feels surprisingly natural.",
+      "My beb, I hope every day gives us one more little reason to understand, appreciate, and enjoy each other's company. ❤️",
   },
 
   {
-    day: 44,
-    emoji: "😂",
-    title: "Beb, Listen",
+    title: "Day 45 — Halfway Feeling",
     message:
-      "I have decided that I deserve at least one smile from you today. Please cooperate. 😂❤️",
+      "We're getting closer and closer. And somewhere between the beginning and now, this countdown started feeling surprisingly personal. 💕",
   },
 
   {
-    day: 45,
-    emoji: "❤️",
-    title: "Halfway-ish",
+    title: "Day 46 — Sweet Moment",
     message:
-      "We're getting closer to the special day. And honestly, I'm enjoying these little moments along the way.",
+      "Today deserves a simple little message: you're special, you're appreciated, and yes... you're being thought about. ❤️",
   },
 
   {
-    day: 46,
-    emoji: "😊",
-    title: "A Simple Hello",
+    title: "Day 47 — One More Smile",
     message:
-      "Hello, Beb. That's the entire message. Sometimes simple is enough. ❤️",
+      "My beb, if you've smiled while reading this, mission accomplished. If not, I'm officially requesting one immediately. 😄💕",
   },
 
   {
-    day: 47,
-    emoji: "🌸",
-    title: "Little Things",
+    title: "Day 48 — Almost Halfway",
     message:
-      "It's usually the little things that make people special. A laugh. A way of speaking. A tiny habit. I'm enjoying noticing yours.",
+      "We're nearly halfway there. One day, we'll look back at these tiny countdown messages and smile at how it all began. ❤️",
   },
 
   {
-    day: 48,
-    emoji: "😉",
-    title: "Caught",
+    title: "Day 49 — One More Day",
     message:
-      "If you're smiling while reading this, I win. If you're not smiling yet, read it again. 😌",
+      "Tomorrow makes it fifty. But today gets its own little place too, because every day with a little happiness deserves to be noticed. 💗",
   },
 
   {
-    day: 49,
-    emoji: "💗",
-    title: "Almost Fifty",
+    title: "Day 50 — Halfway",
     message:
-      "You're slowly becoming one of those people whose presence makes a day feel a little nicer.",
+      "Fifty days! Halfway through the countdown. My beb, here's to all the little smiles, conversations, and memories still waiting for us. ❤️",
   },
 
   {
-    day: 50,
-    emoji: "🎉",
-    title: "Fifty!",
+    title: "Day 51 — After Fifty",
     message:
-      "Half a hundred surprises! Beb, I hope at least a few of these have made you smile. ❤️",
+      "The number keeps getting smaller, but somehow the excitement keeps getting bigger. That's a nice little problem to have. 💕",
   },
 
   {
-    day: 51,
-    emoji: "☀️",
-    title: "Good Morning Energy",
+    title: "Day 52 — A Little Sweetness",
     message:
-      "Whatever time you're reading this, consider it a tiny burst of good energy sent directly to you. ✨",
+      "Shreemahal, here's something sweet for today: may you always have people around you who make you feel valued, comfortable, and loved. ❤️",
   },
 
   {
-    day: 52,
-    emoji: "🥰",
-    title: "A Little Appreciation",
+    title: "Day 53 — My Beb",
     message:
-      "I appreciate the little moments we've shared while getting to know each other. They mean more than you probably realise.",
+      "My beb, you're becoming a very lovely part of this little countdown. Every day now feels like another page in our beginning. 💗",
   },
 
   {
-    day: 53,
-    emoji: "😂",
-    title: "Breaking News",
+    title: "Day 54 — A Tiny Smile",
     message:
-      "Today's breaking news: Shreemahal is still cute. Experts are confused. I personally am not surprised. 😂❤️",
+      "A tiny surprise for a tiny moment of happiness. That's all today's message needs to be. So... smile. 😊❤️",
   },
 
   {
-    day: 54,
-    emoji: "🌷",
-    title: "Just A Smile",
+    title: "Day 55 — Closer",
     message:
-      "You don't need a reason to smile today. But if you want one, here I am trying my best. ❤️",
+      "Fifty-five days gone. The special day is getting closer, and I'm looking forward to the person standing beside me when it arrives. ❤️",
   },
 
   {
-    day: 55,
-    emoji: "💫",
-    title: "Fifty Five",
+    title: "Day 56 — Eight Weeks",
     message:
-      "There's something comforting about knowing there's someone you can talk to and simply be yourself with.",
+      "Eight weeks of little countdown moments. And yes, I'm still enjoying every one of them. Especially the ones meant for you. 💕",
   },
 
   {
-    day: 56,
-    emoji: "😌",
-    title: "Beb",
+    title: "Day 57 — A Little Flirty",
     message:
-      "I hope you never feel like you need to pretend around me. The real you is the person I'm interested in knowing.",
+      "My beb, I think you're slowly becoming a dangerous combination of cute, special, and difficult to ignore. 😏❤️",
   },
 
   {
-    day: 57,
-    emoji: "❤️",
-    title: "A Quiet One",
+    title: "Day 58 — Almost Sixty",
     message:
-      "Today doesn't need a big message. Just this little heart from me to you. ❤️",
+      "Two more days to sixty. But today deserves its own smile, because you're the reason this countdown exists in the first place. 💗",
   },
 
   {
-    day: 58,
-    emoji: "😉",
-    title: "One More Thing",
+    title: "Day 59 — Tomorrow",
     message:
-      "You're making it surprisingly easy for me to look forward to our conversations. Just thought you should know.",
+      "Tomorrow is sixty. Today is fifty-nine. And every number feels a little more exciting because it brings us closer. ❤️",
   },
 
   {
-    day: 59,
-    emoji: "🌸",
-    title: "Almost Sixty",
+    title: "Day 60 — Sixty",
     message:
-      "Another day closer. Another tiny reason to smile. And another message for my Beb. ❤️",
+      "Sixty days! We're well into this little journey now. My beb, I hope these messages become tiny memories you'll smile about later. 💕",
   },
 
   {
-    day: 60,
-    emoji: "🎉",
-    title: "Sixty!",
+    title: "Day 61 — A New Chapter",
     message:
-      "Sixty surprises! At this point, I think you officially owe me one smile. 😌❤️",
+      "Every beautiful chapter starts somewhere. Maybe this is one of the little pages we'll remember later and smile about. ❤️",
   },
 
   {
-    day: 61,
-    emoji: "😊",
-    title: "A Nice Habit",
+    title: "Day 62 — Just For You",
     message:
-      "Talking to you is slowly becoming one of those little habits I don't want to lose.",
+      "Shreemahal, this corner of the internet has only one purpose: to remind you that somebody thought you deserved a little happiness today. 💗",
   },
 
   {
-    day: 62,
-    emoji: "💗",
-    title: "Just For You",
+    title: "Day 63 — Sixty Three",
     message:
-      "Shreemahal, I hope you know there's someone who genuinely enjoys seeing you happy.",
+      "My beb, another day, another little smile. I hope this one finds you at exactly the right moment. ❤️",
   },
 
   {
-    day: 63,
-    emoji: "🥰",
-    title: "One More Thing",
+    title: "Day 64 — Little Happiness",
     message:
-      "Beb, I'm beginning to suspect that making you smile is becoming one of my favourite hobbies. 😌❤️",
+      "Happiness doesn't always need a big reason. Sometimes it's just a nice message waiting for you when you least expect it. 💕",
   },
 
   {
-    day: 64,
-    emoji: "😂",
-    title: "No Pressure",
+    title: "Day 65 — A Little Appreciation",
     message:
-      "Today's surprise comes with absolutely no expectations. Except maybe one tiny smile. That's all. 😂",
+      "Sivagama Sundari, you're worth appreciating not only on special days, but also on completely ordinary ones like today. ❤️",
   },
 
   {
-    day: 65,
-    emoji: "✨",
-    title: "Sixty Five",
+    title: "Day 66 — Closer Still",
     message:
-      "Sometimes you meet someone and slowly realise that knowing them is becoming something you genuinely look forward to.",
+      "The countdown is shrinking. The excitement is growing. And yes, I'm still saving a little smile for you every day. 💗",
   },
 
   {
-    day: 66,
-    emoji: "🌷",
-    title: "A Little Flower",
+    title: "Day 67 — Cute Thought",
     message:
-      "Sending you a tiny virtual flower today. 🌷 No watering required. Just smile.",
+      "I wonder if you know how easily your name can turn an ordinary thought into a happy one. Maybe now you do. ❤️",
   },
 
   {
-    day: 67,
-    emoji: "😏",
-    title: "Beb Alert",
+    title: "Day 68 — My Beb",
     message:
-      "Warning: Thinking about you may randomly cause smiling. I have experienced this personally. 😌❤️",
+      "My beb, I hope you know that this little website isn't about counting days. It's about making each day feel a little more special. 💕",
   },
 
   {
-    day: 68,
-    emoji: "❤️",
-    title: "Honestly",
+    title: "Day 69 — A Little Wink",
     message:
-      "I'm really enjoying getting to know you. That's all. No fancy words needed.",
+      "Just passing by to leave a wink, a smile, and a tiny reminder that you're becoming very hard to not adore. 😉❤️",
   },
 
   {
-    day: 69,
-    emoji: "😂",
-    title: "Nice",
+    title: "Day 70 — Seventy",
     message:
-      "Yes, I noticed the number too. No, I don't have a clever message for it. 😂 Let's just keep this wholesome.",
+      "Seventy days closer! We've come a long way from Day 1. And the best part is that the most exciting days are still ahead. 💗",
   },
 
   {
-    day: 70,
-    emoji: "🎉",
-    title: "Seventy!",
+    title: "Day 71 — A Quiet Thought",
     message:
-      "Seventy little surprises. Only a few more weeks of this countdown. And yes, I'm still having fun making these for you. ❤️",
+      "Sometimes the sweetest feelings are the quiet ones: feeling comfortable, feeling happy, and enjoying someone's presence. ❤️",
   },
 
   {
-    day: 71,
-    emoji: "🥰",
-    title: "A Little Warmth",
+    title: "Day 72 — Smile Collection",
     message:
-      "Some people bring excitement. Some bring calm. I think you're slowly becoming a little bit of both.",
+      "I'm slowly collecting tiny moments where you make me smile. This message is another one of them. 💕",
   },
 
   {
-    day: 72,
-    emoji: "💗",
-    title: "My Beb",
+    title: "Day 73 — Almost There",
     message:
-      "Beb, I hope we always keep the simple things nice — talking, laughing and making each other smile.",
+      "We're getting closer, my beb. Not just to one special date, but to many ordinary days that might become special because we're sharing them. ❤️",
   },
 
   {
-    day: 73,
-    emoji: "🌸",
-    title: "Seventy Three",
+    title: "Day 74 — A Little Love",
     message:
-      "Just passing by with another tiny reminder that someone is thinking of you today. ❤️",
+      "A little love, packed into a few words, delivered straight to you. That's today's surprise. 💗",
   },
 
   {
-    day: 74,
-    emoji: "😉",
-    title: "Confession",
+    title: "Day 75 — Seventy Five",
     message:
-      "I think your smile might be becoming one of my favourite things. There, I said it. 😌❤️",
+      "Seventy-five days! Only a little more of this countdown remains. But don't worry, I've still got plenty of little smiles left for you. ❤️",
   },
 
   {
-    day: 75,
-    emoji: "🎀",
-    title: "Seventy Five",
+    title: "Day 76 — For Shreemahal",
     message:
-      "Three quarters of the way through! And somehow, I still have plenty of things I want to tell you.",
+      "Shreemahal, today this entire little message is simply for you. No reason needed. You deserve a little sweetness today. 💕",
   },
 
   {
-    day: 76,
-    emoji: "😂",
-    title: "Daily Reminder",
+    title: "Day 77 — Lucky Seven",
     message:
-      "Please remember to drink water, take breaks and smile at least once. This message is officially your reminder. ❤️",
+      "Seventy-seven sounds lucky. And honestly, I'm starting to think meeting you was one of my luckier things too. ❤️",
   },
 
   {
-    day: 77,
-    emoji: "✨",
-    title: "Lucky Seven",
+    title: "Day 78 — A Little Flirt",
     message:
-      "A little lucky number for a little lucky person. Hope something nice finds you today. ❤️",
+      "My beb, if being this adorable was a competition, I'm pretty sure you'd be winning without even trying. 😌❤️",
   },
 
   {
-    day: 78,
-    emoji: "😊",
-    title: "A Small Smile",
+    title: "Day 79 — One More",
     message:
-      "If you're having a busy day, take this as your two-second break. Breathe. Smile. Continue. You've got this.",
+      "One more day until eighty. The numbers are moving fast now. Keep that smile ready. 💗",
   },
 
   {
-    day: 79,
-    emoji: "💫",
-    title: "Almost There",
+    title: "Day 80 — Eighty",
     message:
-      "The countdown is getting shorter. I'm starting to feel that little excitement myself. ❤️",
+      "Eighty days closer to our special day. My beb, I hope this little countdown reminds you how excited I am for what's ahead. ❤️",
   },
 
   {
-    day: 80,
-    emoji: "🎉",
-    title: "Eighty!",
+    title: "Day 81 — Little Reminder",
     message:
-      "Eighty surprises! Beb, I hope you've enjoyed at least a few of these silly little messages. I've definitely enjoyed making them.",
+      "Just a reminder from your little corner of the internet: you are appreciated, you are special, and you're definitely being thought about today. 💕",
   },
 
   {
-    day: 81,
-    emoji: "🌷",
-    title: "For Your Day",
+    title: "Day 82 — Sweetness",
     message:
-      "Whatever is waiting for you today, I hope you handle it with that smile of yours. ❤️",
+      "Some days need a long message. Today doesn't. Today just needs: Shreemahal, you're special. That's it. ❤️",
   },
 
   {
-    day: 82,
-    emoji: "🥰",
-    title: "Getting Closer",
+    title: "Day 83 — Getting Close",
     message:
-      "Every day we're getting a little closer to 19 November. Somehow that feels both exciting and a little unbelievable.",
+      "The countdown is getting smaller and the date is becoming more real. Somehow that makes every little day feel sweeter. 💗",
   },
 
   {
-    day: 83,
-    emoji: "😏",
-    title: "One Question",
+    title: "Day 84 — Twelve Weeks",
     message:
-      "Actually, no questions today. Just a statement: you're pretty adorable, Beb. ❤️",
+      "Twelve weeks of countdown moments. That's a lot of little messages, but somehow I still have more things I want to tell/experience you. ❤️",
   },
 
   {
-    day: 84,
-    emoji: "😂",
-    title: "Tiny Complaint",
+    title: "Day 85 — My Favourite Part",
     message:
-      "I have one complaint. You keep being easy to like. Please resolve this immediately. 😂❤️",
+      "My favourite part isn't watching the number go down. It's knowing there's someone special at the end of it. 💕",
   },
 
   {
-    day: 85,
-    emoji: "💗",
-    title: "Eighty Five",
+    title: "Day 86 — A Little Spark",
     message:
-      "At this point, I think you're officially part of my everyday thoughts. And honestly, I'm okay with that.",
+      "Sivagama Sundari, here's a tiny spark of happiness for your day. Keep it with you. ✨❤️",
   },
 
   {
-    day: 86,
-    emoji: "✨",
-    title: "A Little Excitement",
+    title: "Day 87 — Almost Ninety",
     message:
-      "The countdown is getting real now. I'm genuinely looking forward to the day we're counting down to. ❤️",
+      "Three more days until ninety. The countdown is running faster than I expected, and I'm definitely not complaining. 💗",
   },
 
   {
-    day: 87,
-    emoji: "🌸",
-    title: "Just A Reminder",
+    title: "Day 88 — Almost There",
     message:
-      "You're doing better than you think. Be kind to yourself today, Beb.",
+      "My beb, we're getting closer. And every time I look at the date, I get a little more excited about what it means. ❤️",
   },
 
   {
-    day: 88,
-    emoji: "😊",
-    title: "Smile Check",
+    title: "Day 89 — Tomorrow",
     message:
-      "Smile check! If you smiled, excellent. If not, I'm sending another one. 😊❤️",
+      "Tomorrow is ninety. Today is another little reminder that beautiful things are worth waiting for. 💕",
   },
 
   {
-    day: 89,
-    emoji: "💫",
-    title: "Almost Ninety",
+    title: "Day 90 — Ninety",
     message:
-      "Another little day, another little message, another reason to think of you.",
+      "Ninety days! Only a little stretch remains now. My beb, we're getting really close to our special day. ❤️",
   },
 
   {
-    day: 90,
-    emoji: "🎉",
-    title: "Ninety!",
+    title: "Day 91 — New Feeling",
     message:
-      "Ninety surprises! Only ten more after this. I hope you're ready for the final stretch, Beb. ❤️",
+      "At some point, a countdown stops feeling like waiting and starts feeling like excitement. I think we're there now. 💗",
   },
 
   {
-    day: 91,
-    emoji: "🥰",
-    title: "A Little Closer",
+    title: "Day 92 — A Little Closer",
     message:
-      "We're getting closer to that special date, and I'm genuinely happy that you're the person I'm sharing this journey with.",
+      "Every sunrise brings us one step closer. And today, I just wanted to leave you one small smile to carry with you. ❤️",
   },
 
   {
-    day: 92,
-    emoji: "🌷",
-    title: "For Shreemahal",
+    title: "Day 93 — For My Beb",
     message:
-      "Shreemahal, here's a little flower for you today. 🌷 Consider it a tiny virtual hug.",
+      "My beb, if I could package a warm hug into a message, this would be it. Consider yourself virtually hugged today. 🤗❤️",
   },
 
   {
-    day: 93,
-    emoji: "😌",
-    title: "Simple Happiness",
+    title: "Day 94 — Sweet Thought",
     message:
-      "I think some of the best things start quietly. A conversation. A smile. Getting to know someone. ❤️",
+      "Shreemahal, some people make a place feel warmer simply by being there. I have a feeling you're going to be that person for me. 💕",
   },
 
   {
-    day: 94,
-    emoji: "😉",
-    title: "Beb",
+    title: "Day 95 — Ninety Five",
     message:
-      "Just so we're clear, you're still allowed to blame me whenever you randomly smile at your phone. 😌❤️",
+      "Ninety-five days. The big day is getting closer and closer. And yes, I'm quietly getting more excited every day. ❤️",
   },
 
   {
-    day: 95,
-    emoji: "✨",
-    title: "Five More",
+    title: "Day 96 — Almost",
     message:
-      "Only five more surprises after this. The countdown is almost at the finish line.",
+      "We're entering the final stretch now. Just a few more little surprises before the big one. 💗",
   },
 
   {
-    day: 96,
-    emoji: "💗",
-    title: "Ninety Six",
+    title: "Day 97 — Little Excitement",
     message:
-      "A tiny message from me: I'm happy you're here. I'm happy we're getting to know each other. ❤️",
+      "My beb, there is something really nice about knowing that a beautiful day is waiting for us just around the corner. ❤️",
   },
 
   {
-    day: 97,
-    emoji: "🥰",
-    title: "Three More",
+    title: "Day 98 — Getting Real",
     message:
-      "Three more little surprises after today. Somehow this tiny countdown became something I really enjoyed doing for you.",
+      "Ninety-eight days behind us. The date is no longer just a date on the calendar. It's becoming something we can almost touch. 💕",
   },
 
   {
-    day: 98,
-    emoji: "🌸",
-    title: "Almost",
+    title: "Day 99 — One Hundred Tomorrow",
     message:
-      "Almost there, Beb. Whatever today looks like, I hope there's something in it that makes you genuinely happy.",
+      "Tomorrow marks a very special number. But today gets its own little smile because every step matters. ❤️",
   },
 
   {
-    day: 99,
-    emoji: "❤️",
-    title: "Tomorrow",
+    title: "Day 100 — One Hundred",
     message:
-      "One more surprise after this. And then the countdown reaches its final day. I'm really glad I made this little thing for you.",
+      "One hundred days closer! My beb, imagine all the little moments still waiting for us. I'm genuinely excited for them. 💗",
   },
 
   {
-    day: 100,
-    emoji: "🎉",
-    title: "The Last Surprise",
+    title: "Day 101 — Almost There",
     message:
-      "100 little surprises. 100 little reasons to smile. And one simple truth: I'm really happy that our arranged beginning brought you into my life, Beb. ❤️",
+      "The countdown is getting serious now. Just a little more waiting, a little more excitement, and then our special day will be here. ❤️",
   },
+
+  {
+        title: "Day 102 — Just You",
+        message:
+          "My beb, there are only a few moments in life that make you stop and think, 'Wow, this is really happening.' I think we're getting close to one of those moments. And when I look at this journey, there's only one person I'd want beside me — you, Shreemahal. ❤️",
+        },
 ];
 
 export default surprises;
